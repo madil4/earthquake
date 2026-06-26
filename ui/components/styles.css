@@ -1,0 +1,18 @@
+#components {
+  width: fit-content; /* Fix blocking the viewer pointer events */
+}
+
+#components .components-column {
+  display: flex;
+  align-items: flex-end;
+}
+
+#components .components-standard-slot {
+  display: flex;
+  align-items: flex-end;
+}
+
+#components .components-standard-slot[hidden],
+#components .components-earthquake-slot[hidden] {
+  display: none;
+}
