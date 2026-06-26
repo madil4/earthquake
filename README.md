@@ -1,5 +1,20 @@
 # Awatif
 
+## Earthquake App
+
+This app is a small Awatif earthquake-analysis demo. It opens a prebuilt multi-story frame, applies floor mass sources and fixed base supports, runs a linear earthquake response simulation, and shows the animated deformed shape with playback controls and earthquake graphs.
+
+To run it locally, use Node.js 22 or newer:
+
+```bash
+npm install
+npm run dev
+```
+
+The dev server is powered by Vite and will open the app in your browser automatically.
+
+## About Awatif
+
 Awatif is an AI-native platform for building structural engineering automation tools.
 
 It combines super-fast FEM, AI-assisted modeling, design checks, reports, and drawings into simple web-based tools that help engineers automate the work they repeat every week.
